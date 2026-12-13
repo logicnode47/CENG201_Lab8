@@ -133,7 +133,18 @@ public class ChocolateDistribution {
             System.out.println("Minimum difference: " +
                     (selected[m - 1] - selected[0]));
         }
+        
 
         input.close();
     }
+    /*
+     * Time Complexity
+     * Merge Sort: O(n log n)
+     * Merge Sort divides the array into two parts.
+     * It has about log n levels.
+     * Each level takes O(n) time.
+     * Examining consecutive groups: O(n)
+     * We check each group one time.
+     * Each check takes constant time.
+     */
 }
